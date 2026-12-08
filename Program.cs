@@ -1,17 +1,46 @@
-namespace FIRST_Desktop_app
+﻿using System;
+using DataBase_form_project.Admin;
+using DataBase_form_project.User;
+
+namespace DataBase_form_project
 {
-    internal static class Program
+    internal class Program
     {
-        /// <summary>
-        ///  The main entry point for the application.
-        /// </summary>
-        [STAThread]
-        static void Main()
+        static void Main(string[] args)
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
-            ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
+            while (true)
+            {
+                Console.Clear();
+
+                Console.WriteLine("===== LIBRARY MANAGEMENT SYSTEM =====");
+                Console.WriteLine("1. Admin");
+                Console.WriteLine("2. User");
+                Console.WriteLine("3. Exit");
+
+                Console.Write("Enter your choice: ");
+                string choice = Console.ReadLine();
+
+                if (choice == "1")
+                {
+                    Admin_UI admin = new Admin_UI();
+                    admin.ShowMenu();
+
+                }
+                else if (choice == "2")
+                {
+                    User_Ui user = new User_Ui();
+                    user.Start();
+                }
+                else if (choice == "3")
+                {
+                    Console.WriteLine("Thank you!");
+                    break;
+                }
+                else
+                {
+                    Console.WriteLine("Invalid choice!");
+                }
+            }
         }
     }
 }
