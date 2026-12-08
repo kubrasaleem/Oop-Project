@@ -1,48 +1,17 @@
-﻿using PROJECT1.ADMIN;
-using PROJECT1.USER;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace PROJECT1
+namespace FIRST_Desktop_app
 {
-internal class Program
+    internal static class Program
     {
-        static void Main(string[] args)
+        /// <summary>
+        ///  The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
         {
-            while (true)
-            {
-                Console.Clear();
-                Console.WriteLine("\n===== LIBRARY SYSTEM =====");
-                Console.WriteLine("1. Admin Menu");
-                Console.WriteLine("2. User Menu");
-                Console.WriteLine("3. Exit");
-                Console.Write("Enter choice: ");
-                string choice = Console.ReadLine();
-                if (choice == "1")
-                {
-                    Console.Clear();
-                    AdminUI admin = new AdminUI();
-                    admin.ShowMenu();
-                }
-                else if (choice == "2")
-                {
-                    Console.Clear();
-                    UserUI user = new UserUI();
-                    user.Start();
-                }
-                else if (choice == "3")
-                {
-                    break;
-                }
-                else
-                {
-                    Console.WriteLine("Invalid choice!");
-                }
-            }
+            // To customize application configuration such as set high DPI settings or default font,
+            // see https://aka.ms/applicationconfiguration.
+            ApplicationConfiguration.Initialize();
+            Application.Run(new Form1());
         }
     }
 }
-

@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AddBookForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Availabilityform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Deletebookform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Historyform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Issue Request Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Issuebookform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Lowstockbookform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Myissuedbookform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Reservebookform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Return Request form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Returnbookform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Rulesform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Searchbookform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Sortbookform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Updatebookform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Viewbookform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
