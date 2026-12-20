@@ -1,46 +1,22 @@
 ﻿using System;
-using DataBase_form_project.Admin;
-using DataBase_form_project.User;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using System.Windows.Forms;
 
-namespace DataBase_form_project
+namespace Game_project_practice
 {
-    internal class Program
+    internal static class Program
     {
-        static void Main(string[] args)
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
         {
-            while (true)
-            {
-                Console.Clear();
-
-                Console.WriteLine("===== LIBRARY MANAGEMENT SYSTEM =====");
-                Console.WriteLine("1. Admin");
-                Console.WriteLine("2. User");
-                Console.WriteLine("3. Exit");
-
-                Console.Write("Enter your choice: ");
-                string choice = Console.ReadLine();
-
-                if (choice == "1")
-                {
-                    Admin_UI admin = new Admin_UI();
-                    admin.ShowMenu();
-
-                }
-                else if (choice == "2")
-                {
-                    User_Ui user = new User_Ui();
-                    user.Start();
-                }
-                else if (choice == "3")
-                {
-                    Console.WriteLine("Thank you!");
-                    break;
-                }
-                else
-                {
-                    Console.WriteLine("Invalid choice!");
-                }
-            }
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
         }
     }
 }
